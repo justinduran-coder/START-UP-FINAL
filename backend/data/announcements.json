@@ -1,0 +1,16 @@
+[
+  {
+    "id": "A1",
+    "title": "Road maintenance on J.C. Aquino Avenue",
+    "type": "traffic",
+    "description": "Expect slowdowns between City Hall and Robinsons Place from 2pm to 5pm.",
+    "updated_at": "2026-05-05T08:00:00Z"
+  },
+  {
+    "id": "A2",
+    "title": "Tricycle queue changes near Gaisano Mall",
+    "type": "service",
+    "description": "Temporary staging area moved to the south parking lot of Gaisano Mall.",
+    "updated_at": "2026-05-05T09:30:00Z"
+  }
+]

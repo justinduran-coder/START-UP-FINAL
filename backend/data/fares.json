@@ -1,0 +1,8 @@
+[
+  { "route_id": "J01", "base_fare": 12 },
+  { "route_id": "J02", "base_fare": 15 },
+  { "route_id": "J03", "base_fare": 15 },
+  { "route_id": "J04", "base_fare": 12 },
+  { "route_id": "TR01", "base_fare": 50 },
+  { "route_id": "TR02", "base_fare": 30 }
+]

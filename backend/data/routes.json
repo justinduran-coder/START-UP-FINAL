@@ -1,0 +1,62 @@
+[
+  {
+    "id": "J01",
+    "name": "City Hall - Gaisano",
+    "type": "jeepney",
+    "stops": [
+      { "landmark_id": "L2", "stop_order": 1 },
+      { "landmark_id": "L5", "stop_order": 2 },
+      { "landmark_id": "L6", "stop_order": 3 },
+      { "landmark_id": "L1", "stop_order": 4 }
+    ]
+  },
+  {
+    "id": "J02",
+    "name": "Gaisano - Bancasi Airport",
+    "type": "jeepney",
+    "stops": [
+      { "landmark_id": "L1", "stop_order": 1 },
+      { "landmark_id": "L6", "stop_order": 2 },
+      { "landmark_id": "L10", "stop_order": 3 },
+      { "landmark_id": "L3", "stop_order": 4 }
+    ]
+  },
+  {
+    "id": "J03",
+    "name": "Cathedral - Airport",
+    "type": "jeepney",
+    "stops": [
+      { "landmark_id": "L4", "stop_order": 1 },
+      { "landmark_id": "L1", "stop_order": 2 },
+      { "landmark_id": "L3", "stop_order": 3 }
+    ]
+  },
+  {
+    "id": "TR01",
+    "name": "Gaisano - Ampayon",
+    "type": "tricycle",
+    "stops": [
+      { "landmark_id": "L1", "stop_order": 1 },
+      { "landmark_id": "L8", "stop_order": 2 }
+    ]
+  },
+  {
+    "id": "TR02",
+    "name": "City Hall - St. Joseph Village",
+    "type": "tricycle",
+    "stops": [
+      { "landmark_id": "L2", "stop_order": 1 },
+      { "landmark_id": "L7", "stop_order": 2 }
+    ]
+  },
+  {
+    "id": "J04",
+    "name": "Market - Airport",
+    "type": "jeepney",
+    "stops": [
+      { "landmark_id": "L5", "stop_order": 1 },
+      { "landmark_id": "L10", "stop_order": 2 },
+      { "landmark_id": "L3", "stop_order": 3 }
+    ]
+  }
+]

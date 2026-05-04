@@ -1,0 +1,15 @@
+{
+  "name": "sakaysmart-butuan-backend",
+  "version": "1.0.0",
+  "description": "Backend API for SakaySmart Butuan route planning MVP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "deploy": "node ../deploy.js deploy"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

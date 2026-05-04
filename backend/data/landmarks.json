@@ -1,0 +1,12 @@
+[
+  { "id": "L1", "name": "Gaisano Mall Butuan", "latitude": 8.9462, "longitude": 125.5335 },
+  { "id": "L2", "name": "Butuan City Hall", "latitude": 8.9541, "longitude": 125.5480 },
+  { "id": "L3", "name": "Bancasi Airport", "latitude": 8.9517, "longitude": 125.4990 },
+  { "id": "L4", "name": "Butuan Cathedral", "latitude": 8.9449, "longitude": 125.5311 },
+  { "id": "L5", "name": "Libertad Market", "latitude": 8.9363, "longitude": 125.5444 },
+  { "id": "L6", "name": "Robinsons Place Butuan", "latitude": 8.9382, "longitude": 125.5415 },
+  { "id": "L7", "name": "St. Joseph Village", "latitude": 8.9600, "longitude": 125.5400 },
+  { "id": "L8", "name": "Ampayon Public Market", "latitude": 8.9840, "longitude": 125.5730 },
+  { "id": "L9", "name": "Southmont City", "latitude": 8.9555, "longitude": 125.5533 },
+  { "id": "L10", "name": "Dau Terminal", "latitude": 8.9490, "longitude": 125.5250 }
+]
